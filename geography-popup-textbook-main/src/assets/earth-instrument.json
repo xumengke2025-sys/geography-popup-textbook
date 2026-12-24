@@ -1,0 +1,8 @@
+{
+  "pageAnchor": [0.49, 0.46],
+  "footprint": [0.164, 0.094],
+  "plinthHeight": 0.013,
+  "globeCenter": [-0.028, 0.048, -0.002],
+  "railY": 0.0205,
+  "extractTravel": [0, 0.058, 0.052, 0]
+}

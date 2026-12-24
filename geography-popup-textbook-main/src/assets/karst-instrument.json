@@ -1,0 +1,14 @@
+{
+  "pageAnchor": [0.538, 0.45],
+  "footprint": [0.166, 0.098],
+  "plinthHeight": 0.013,
+  "tray": {
+    "centerX": 0.032,
+    "yBase": 0.019,
+    "centerZ": -0.003,
+    "width": 0.072,
+    "depth": 0.042,
+    "heightScale": 0.00108,
+    "nozzleY": 0.062
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "pageAnchor": [0.538, 0.44],
+  "footprint": [0.160, 0.094],
+  "plinthHeight": 0.013,
+  "column": {
+    "yMin": 0.022,
+    "yMax": 0.092,
+    "tempXMin": 0.014,
+    "tempXMax": 0.056,
+    "tempZ": -0.0055
+  }
+}

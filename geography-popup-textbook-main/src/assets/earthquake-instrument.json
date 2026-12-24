@@ -1,0 +1,20 @@
+{
+  "pageAnchor": [0.538, 0.44],
+  "footprint": [0.164, 0.094],
+  "plinthHeight": 0.013,
+  "crust": {
+    "scale": 0.0012,
+    "modelXMin": 7,
+    "modelSurface": 15.2,
+    "xMin": -0.072,
+    "xMax": 0.030,
+    "yBottom": 0.015,
+    "ySurface": 0.049,
+    "zFront": 0.024,
+    "zBack": -0.024,
+    "source": [-0.0372, 0.03556, 0.0245],
+    "stationSpire": [-0.0192, 0.0595, 0.004],
+    "nearTown": [-0.0324, 0.0535, -0.004],
+    "farTown": [0.0156, 0.0545, 0.003]
+  }
+}

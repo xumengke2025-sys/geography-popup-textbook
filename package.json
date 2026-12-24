@@ -1,26 +1,13 @@
 {
-  "name": "earth-fieldbook",
-  "version": "1.0.0",
+  "name": "earth-fieldbook-dual",
   "private": true,
-  "type": "module",
+  "version": "2.0.0",
+  "engines": { "node": ">=22.12.0" },
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "tsc && vite build",
-    "test": "vitest run",
-    "test:e2e": "playwright test",
-    "preview": "vite preview --host 127.0.0.1"
-  },
-  "dependencies": {
-    "three": "0.187.0"
-  },
-  "devDependencies": {
-    "@fontsource/noto-sans-sc": "^5.3.1",
-    "@fontsource/noto-serif-sc": "^5.3.1",
-    "@playwright/test": "^1.58.2",
-    "@types/node": "^24.19.2",
-    "@types/three": "^0.183.1",
-    "typescript": "~5.9.3",
-    "vite": "8.3.5",
-    "vitest": "^4.0.18"
+    "setup": "npm ci --prefix geography-popup-textbook-main && npm ci --prefix geography-popup-textbook-book2",
+    "build": "node atlas/site.mjs",
+    "start": "node atlas/server.mjs --no-open",
+    "dev": "npm run build && npm start",
+    "test": "npm test --prefix geography-popup-textbook-main && npm test --prefix geography-popup-textbook-book2"
   }
 }

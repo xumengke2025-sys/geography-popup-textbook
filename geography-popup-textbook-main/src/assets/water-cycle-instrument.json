@@ -1,0 +1,20 @@
+{
+  "pageAnchor": [0.538, 0.44],
+  "footprint": [0.168, 0.098],
+  "plinthHeight": 0.013,
+  "crankTurns": 4,
+  "model": {
+    "originX": 0.012,
+    "originZ": -0.006,
+    "scaleX": 0.00106,
+    "scaleY": 0.00096,
+    "scaleZ": 0.00092,
+    "yBase": 0.018
+  },
+  "track": {
+    "xMin": -0.032,
+    "xMax": 0.056,
+    "y": 0.0205,
+    "z": 0.0295
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "pageAnchor": [0.546, 0.395],
+  "stationImageTop": 0.6083,
+  "tank": { "left": -0.077, "right": 0.045, "back": -0.043, "front": 0.032, "floor": 0.0125, "rim": 0.046 },
+  "beach": { "toe": -0.057, "slope": 0.285, "bend": 0.0042 },
+  "baseWaterY": 0.026, "amplitude": 0.008,
+  "boat": { "x": -0.027, "z": -0.005, "draft": 0.00215, "length": 0.019, "beam": 0.0056 },
+  "input": { "x": 0.0555, "z": 0.015, "height": 0.028, "radius": 0.013 },
+  "spur": { "module": 0.00085, "teeth": [14,28] },
+  "dialRadius": 0.020,
+  "hoursPerTurn": 12, "maxTurns": 2
+}

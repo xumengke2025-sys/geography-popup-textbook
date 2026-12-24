@@ -1,0 +1,22 @@
+{
+  "pageAnchor": [0.49, 0.44],
+  "footprint": [0.168, 0.094],
+  "plinthHeight": 0.013,
+  "crankTurns": 4,
+  "coast": {
+    "xLandMin": -0.044,
+    "xShore": 0.002,
+    "xSeaMax": 0.058,
+    "yFloor": 0.018,
+    "ySea": 0.025,
+    "zMin": -0.020,
+    "zMax": 0.016
+  },
+  "loop": {
+    "xLand": -0.024,
+    "xSea": 0.032,
+    "yLow": 0.031,
+    "yHigh": 0.062,
+    "z": 0.002
+  }
+}

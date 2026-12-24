@@ -1,0 +1,15 @@
+{
+  "pageAnchor": [0.538, 0.45],
+  "footprint": [0.166, 0.092],
+  "plinthHeight": 0.013,
+  "crankTurns": 4,
+  "tank": {
+    "xMin": -0.040,
+    "xMax": 0.066,
+    "yFloor": 0.019,
+    "yMean": 0.041,
+    "yScale": 0.00112,
+    "zMin": -0.014,
+    "zMax": 0.018
+  }
+}

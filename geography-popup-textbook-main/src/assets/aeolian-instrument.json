@@ -1,0 +1,15 @@
+{
+  "pageAnchor": [0.538, 0.44],
+  "footprint": [0.164, 0.092],
+  "plinthHeight": 0.013,
+  "crankTurns": 6,
+  "tunnel": {
+    "xStart": -0.022,
+    "xEnd": 0.068,
+    "yFloor": 0.0235,
+    "yCeiling": 0.072,
+    "zMin": -0.020,
+    "zMax": 0.024
+  },
+  "specimenCenter": [0.022, 0.0235, 0.002]
+}

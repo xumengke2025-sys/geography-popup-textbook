@@ -1,0 +1,15 @@
+{
+  "pageAnchor": [0.538, 0.45],
+  "footprint": [0.166, 0.098],
+  "plinthHeight": 0.013,
+  "drawerPull": 0.024,
+  "column": {
+    "centerX": 0.004,
+    "width": 0.048,
+    "depth": 0.032,
+    "centerZ": 0.0,
+    "yBottom": 0.018,
+    "yTop": 0.072,
+    "zFront": 0.016
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "pageAnchor": [0.49, 0.45],
+  "footprint": [0.168, 0.094],
+  "plinthHeight": 0.013,
+  "crankTurns": 4,
+  "model": {
+    "originX": -0.008,
+    "originZ": -0.003,
+    "scaleX": 0.00106,
+    "scaleY": 0.00110,
+    "scaleZ": 0.00090,
+    "yFloor": 0.019
+  },
+  "trough": {
+    "xMin": -0.0401,
+    "xMax": 0.0315,
+    "zMin": -0.0210,
+    "zMax": 0.0150,
+    "yTop": 0.0454
+  },
+  "leadscrew": {
+    "x": 0.044,
+    "z": 0.006,
+    "yMin": 0.023,
+    "yMax": 0.056
+  }
+}

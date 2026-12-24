@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122826"><title>地球现场 · 双册地理书桌</title>
+<link rel="icon" href="./vol-1/book.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#0c2324ea,#0c2124f8),url('./vol-1/desk/dark_wood_diff_1k.jpg') center/920px fixed;color:#f9ebce;font-family:"Noto Serif SC","Songti SC",STSong,SimSun,serif;min-height:100vh}
+main{width:min(1120px,92%);margin:auto;padding:clamp(28px,5.2vh,80px) 0 48px}
+header{text-align:center;position:relative}
+h1{font-weight:500;font-size:clamp(33px,4.6vw,58px);letter-spacing:.24em;margin:12px 0 22px;padding-left:.24em}
+header p,small{color:#dfbd83;letter-spacing:.25em;font-size:14px;margin:0}
+header p:before,header p:after{content:"";display:inline-block;width:clamp(36px,7vw,100px);margin:0 14px 5px;height:1px;background:linear-gradient(90deg,transparent,#c7a56e)}
+header p:after{transform:rotate(180deg)}
+#volumes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,54px);margin:32px 0 38px}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fac57e;outline-offset:5px}
+figure{position:relative;margin:0;background:#122b36;border:1px solid #b69a61;padding:5px;box-shadow:0 15px 34px #05070677;transition:transform .32s}
+.volume:nth-child(2) figure{background:#1a372b}
+figure img{display:block;width:100%;height:auto}
+figure:after{position:absolute;inset:10px;content:"";border:1px solid #d9af6577;pointer-events:none}
+.volume:hover figure{transform:translateY(-5px)}
+h2{margin:23px 0 8px;font-weight:500;letter-spacing:.1em;font-size:clamp(21px,2vw,28px);display:flex;gap:16px;align-items:center}
+h2 span{margin-left:auto;color:#e6c38c;font-size:16px;letter-spacing:.06em}
+h2 b{font-size:16px;color:#e8c38a;font-weight:500;letter-spacing:.16em}
+.volume p{color:#c8d5cd;margin:0;font-size:15px;line-height:1.8;letter-spacing:.045em}
+nav{border-top:1px solid #bc9e696b;padding:22px 0 13px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav div{display:flex;gap:14px;align-items:center}
+button,input{color:inherit;font:inherit}
+button{border:none;background:none;padding:7px 0;cursor:pointer;font-size:16px;letter-spacing:.09em;border-bottom:1px solid transparent}
+button[aria-pressed=true],button:hover{color:#ffda91;border-color:#d7ae66}
+input{border:1px solid #a28c62;background:#0d211ed9;padding:12px 14px;font-size:16px;border-radius:2px;width:min(375px,41vw)}
+input::placeholder{color:#bec8bd}output{color:#b3c7c1;font-size:14px}
+#results{display:grid;grid-template-columns:1fr 1fr;gap:0 46px;margin-top:10px}
+#results a{padding:16px 0;border-bottom:1px solid #dfc28c38;display:grid;grid-template-columns:112px 1fr;gap:4px 14px;align-content:center}
+#results img{width:112px;height:79px;object-fit:contain;grid-row:span 3;align-self:center;background:#e8d7b8;border:1px solid #a1824f}#results small{font-size:13px;letter-spacing:.03em;min-width:78px;line-height:1.9}
+#results strong{font-size:17px;font-weight:500;line-height:1.45}#results a:hover strong{color:#ffd977}
+#results em{font:14px/1.6 "Microsoft YaHei",sans-serif;color:#b9cfc4}
+@media(max-width:720px){
+ #volumes,#results{grid-template-columns:1fr}#volumes{gap:26px;margin:18px 0 23px}
+ .volume{display:grid;grid-template-columns:47% 1fr;gap:7px 12px;align-items:end}
+ figure{grid-row:span 2;padding:3px;align-self:center}figure:after{inset:6px}
+ h2{margin:0;display:block;font-size:20px;letter-spacing:.05em}h2 b{display:block;font-size:13px;margin:3px 0}h2 span{display:none}
+ .volume p{font-size:13px;align-self:start;line-height:1.6}
+ nav{flex-direction:column-reverse;align-items:start}input{width:100%}nav div{gap:17px}button{font-size:15px;letter-spacing:.02em}
+ #results a{gap:2px 12px;grid-template-columns:86px 1fr}#results img{width:86px;height:65px}#results small{min-width:72px}
+}
+@media(prefers-reduced-motion:reduce){figure{transition:none}.volume:hover figure{transform:none}}
+</style>
+<main><header><p>普通高中地理 · 必修双册</p><h1>地球现场</h1></header>
+<section id="volumes" aria-label="选择课本">
+<a href="vol-1/" class="volume"><figure><img src="vol-1/textbook/museum/winter-binding.jpg" width="1545" height="1077" alt="日轮星盘，墨蓝金印精装本"></figure><h2><b>必修一</b>自然地理<span>翻开课本　↗</span></h2><p>宇宙中的地球 · 大气 · 水 · 地貌 · 植被与土壤 · 自然灾害</p></a>
+<a href="vol-2/" class="volume"><figure><img src="vol-2/textbook/museum/winter-binding.jpg" width="1545" height="1077" alt="月下港城，松绿金印精装本"></figure><h2><b>必修二</b>人文地理<span>翻开课本　↗</span></h2><p>人口 · 乡村和城镇 · 产业区位 · 交通运输 · 环境与发展</p></a>
+</section>
+<nav aria-label="跨册检索"><div><button data-filter="0" aria-pressed="true">难点精选</button><button data-filter="1">必修一</button><button data-filter="2">必修二</button><button data-filter="3">全部演示</button></div>
+<input id="query" type="search" aria-label="搜索两册演示" placeholder="搜知识点、图号或问题" autocomplete="off"></nav>
+<output id="total" aria-live="polite"></output><section id="results" aria-label="知识点"></section></main>
+<script type="module">
+const input=document.querySelector('#query'),buttons=[...document.querySelectorAll('button')],results=document.querySelector('#results');
+let filter=0;
+const data=await (await fetch('catalog.json')).json();
+const rows=data.flatMap((book,i)=>book.map(f=>({...f,vol:i+1})));
+function render(){
+ const val=input.value.trim().replace(/\s/g,'').toLowerCase();
+ const hits=rows.filter(f=>(filter===3||filter===0&&(val||f.focus)||filter===f.vol)&&[f.title,f.chapter,f.section,f.question,'第'+f.page+'页'].join('').replace(/\s/g,'').toLowerCase().includes(val));
+ document.querySelector('#total').textContent=hits.length?'共 '+hits.length+' 个演示 · 点选实机图，翻到课本对应页':'没有匹配项，试试“水”或“交通”。';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.filter===filter)));
+ results.replaceChildren(...hits.map(f=>{
+   const a=document.createElement('a');a.href='vol-'+f.vol+'/?figure='+encodeURIComponent(f.id);
+   const loc=document.createElement('small'),title=document.createElement('strong'),q=document.createElement('em');
+   loc.textContent=(f.vol===1?'Ⅰ':'Ⅱ')+' · '+f.page+' 页';title.textContent=f.title;
+   q.textContent=f.question!==f.title?f.question:f.section;const image=new Image();image.alt='';image.loading='lazy';image.src=f.art;
+   a.append(image,loc,title,q);return a;
+ }));
+}
+buttons.forEach(b=>b.onclick=()=>{filter=+b.dataset.filter;render()});
+input.oninput=()=>{if(filter===0&&input.value)filter=3;render()};
+input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)results.querySelector('a')?.click()};render();
+</script></html>

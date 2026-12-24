@@ -1,0 +1,13 @@
+{
+  "pageAnchor": [0.49, 0.375],
+  "footprint": [0.146, 0.068],
+  "plinthHeight": 0.013,
+  "monolithBounds": {
+    "minY": 0.014,
+    "maxY": 0.078,
+    "dripX": -0.008,
+    "dripZ": 0.005
+  },
+  "dropTopY": 0.0845,
+  "dropBottomY": 0.0765
+}

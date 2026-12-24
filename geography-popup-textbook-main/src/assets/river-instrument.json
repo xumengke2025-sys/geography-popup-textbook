@@ -1,0 +1,20 @@
+{
+  "pageAnchor": [0.49, 0.45],
+  "footprint": [0.168, 0.094],
+  "plinthHeight": 0.013,
+  "crankTurns": 4,
+  "tray": {
+    "xMin": -0.036,
+    "xMax": 0.068,
+    "yFloor": 0.0175,
+    "yScale": 0.00295,
+    "zMin": -0.025,
+    "zMax": 0.017
+  },
+  "track": {
+    "xMin": -0.024,
+    "xMax": 0.058,
+    "y": 0.0205,
+    "z": 0.0265
+  }
+}

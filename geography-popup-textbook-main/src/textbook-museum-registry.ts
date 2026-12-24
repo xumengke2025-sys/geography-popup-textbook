@@ -1,0 +1,21 @@
+/** IDs of figures backed by high-craftsmanship Cycles OptiX museum GLBs. */
+export const MUSEUM_EXHIBIT_IDS = new Set<string>([
+  'solar',
+  'earth',
+  'history',
+  'atmosphere',
+  'thermal',
+  'breeze',
+  'typhoon',
+  'water',
+  'salinity',
+  'density',
+  'waves',
+  'tides',
+  'karst',
+  'river',
+  'aeolian',
+  'soil-composition',
+  'soil',
+  'earthquake',
+]);

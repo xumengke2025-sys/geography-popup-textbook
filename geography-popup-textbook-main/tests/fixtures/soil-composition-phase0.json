@@ -1,0 +1,517 @@
+[
+  {
+    "role": "soil-matrix",
+    "geometry": {
+      "position": "b7732a681c2b5772faa37845897595f636f0b85d106845eb0dac87f143303633",
+      "color": "613455a754b9abfa9f6b7d29f0563d151417df68d637373814084b6038854de8",
+      "poreContact": "a2aebf496b117cb36f1d4b9fdd78645783a8eff444ec19f7a4900946d8a4acd3",
+      "normal": "99c77269d2d569e8a8c5ac8536db4ef08d9a3aba96a48fa95bec1b7a8a53434b",
+      "aFieldRevealStart": "07540a94841b451c8ea6d9c08c52dd7ac6897c2abfd5e1f3a28b31191577e176",
+      "index": "462ed50120af101fca6d507b855c7ae8f59527c72549d0831b9e9aa3a30e52e8"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "69fccdfb30ec3a54cca02b89fbc89c67b6edb73cda8a9a8fb9328bb55e01a64d",
+      "normal": "42c44a357a93d959fa9fe38193e1044a902a289a6e8c045e6d036f1356b210a7",
+      "aFieldRevealStart": "759f538172bd1c0e0bcfeb16f3304438f99e2129bd9a41b8fc09a7b826d4d149"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "b690d71dc37e052109a220b4a7669d463f6e25b969e421708a7a684233dc42e0",
+      "normal": "21ffe716cd368469ed82fb9307d81eb914a8cf3a8c6633f3b273026400d003d2",
+      "aFieldRevealStart": "7102c381b1fd62737d3e5b4c426de33c91151d31618f0cffa216dd0de500c896"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "07778b1e35947a127812a0fd7cf38499282d73c1e863fef978544909b7267b8c",
+      "normal": "43763744fd9e1c67b3bc7f9297f6b2b1f059a8e79fee34ed55c689d88e9c73be",
+      "aFieldRevealStart": "549a65a50f7095c5b96d10b5b2e12dc27bb427e6bd21a432908cc0b46126f30a"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "c1b94556c5a625e81a7ad86e5cbc4caa56ec70162a5625832346f9c556042aea",
+      "normal": "d48be5c98b48b29235cbdfafa3fa18cb9dfd3a3f5345d9d4fbb27986736297c6",
+      "aFieldRevealStart": "c99309a80fe5f6087260627ba531949362f6560429aa627a29f0db4474b85380"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "7b891e8ec55dca83eeac0ca1566e2e1085aeb082aca94d259cecaf4ccef10c02",
+      "normal": "af0081cc87962a2d1d3024834926c2912afe7a7fe89808fdf246098c2e01226f",
+      "aFieldRevealStart": "83b86ef3d3f5956cacc953026dac67e0646f2e202c1ad4bb0c65cb4a3c022750"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "6239c885749e3c6f7850a0d0b85fc0d177da4e2699193dcf6f6eb5940872ca97",
+      "normal": "04cf538c4d022496ab73955293a8182bcfdb496632f6d0e5e1f0211fd82f1c53",
+      "aFieldRevealStart": "526ad68d2acf87a2a73994477643662e3bf94978a15b10eb2cbff56322731b44"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "ea6841b956a5b6e6c81362f02cccb8322af96aabbfd171e01dd6341d43ddeeac",
+      "normal": "731347fe101cc298f4da855f03c34e6f30c008fc05f2db019004f9311d86702b",
+      "aFieldRevealStart": "c98a8928128ec658cfb015e85cfce4fb1731491b01fb467aa9307a5eff8ffb3d"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "1f201b6b42bd2c9a66bdbd7fbea1bf1331797958d15e496f77cb5c6aa539fd8b",
+      "normal": "7644e91b2fdd54891d9e4a232b0812b0656e8e822eede9bfd4e1fe3ecdd9a0b3",
+      "aFieldRevealStart": "44118aa73a05f49a1d6915e0a7d9f485683128c06ff2498a432f91674c0e07a6"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "c9c7db5150271fa20f2e27429a4377fbb6279329069d5ff65116d418f31720b0",
+      "normal": "58d381c087b4881ef281482722c859f238c12d826fc040b50d90465f474cc3ca",
+      "aFieldRevealStart": "55a0f790a9d4186034b99ddcb85793fae09f57fbab1cd82c6e52e3f0ec101357"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "d7da4fc7d7428f715ae179c969d8cc4ca1d1dcfc437116c80101ef09473a069b",
+      "normal": "8136df89c84f489a3256fee86e642602fc5b5f92f570c189c497f0bc6b07ad42",
+      "aFieldRevealStart": "42e9c4ccfaa09103173ff960c577dfd26464dd5d4f9db376d96d698bd8ac9e00"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "fed97155eb3dd3b812571093f2cac7e49ed073d0c2ec166682937ab72a8521ed",
+      "normal": "e0e55390a18c990773a9bb447f1e797672cfe28970b591fbe0078f7ab6ae7388",
+      "aFieldRevealStart": "a18a61428261f4f8c62a4cc026435cc3e366ab9eff2f2206d92c495eb9fa952c"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "17384d449adcd934465ab5c08d1e525417764dd403c064078afcaea519dee8c7",
+      "normal": "22ddca879fa06b3dd0fca6924c7e25ab9eaa4cdf1bd4bc356f8888da3256119f",
+      "aFieldRevealStart": "5cae933a84a6da5e05a90a733bb7f70f55b2a1606a5fe615e95ee616adef1401"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "b5abec064fb170fdb196649d5cc2b8c9a77d321cb0f287d4920844f990628690",
+      "normal": "bc0a6249e618944f12b64c2a6a7d0113df91436099d2a635b90b1ebab9134808",
+      "aFieldRevealStart": "4cb6f729ed0526b8e72a03e34704a4a8e12ccb4b5b595f7ae0a5bc81f079d166"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "2ebaaffbd7cb1222fcf7761348f21316596c97a6c17ed2a828b569eddf8387ea",
+      "normal": "7abfd07fe75bfcdf5f7d0a42327ae3acb9355eb2bd5c301d071d5230b30978c5",
+      "aFieldRevealStart": "0a32abc92069c5de79716729e40aa24e2afe8282c776f3d008e3694c73c67f7b"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "99b32e59535a88220720aaffe8d8a8f0c22eb48cfd1fa1496467ba3f1046e8e7",
+      "normal": "6ca35c71dc04b3475e4ec702ce03e0abda1c72b8c1cb106ec8ba1e17bfecc047",
+      "aFieldRevealStart": "10c7c02e5aac5a5c9ecac28d5c5423ea78e7605bb6516cfba862085b7ceb4bad"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "b8f310932eaf860dbe000bf456bcd96b3578136f1b937245017f8bd6f39f7fb4",
+      "normal": "15ec2f6a1dcf6f4bfc221148cb90936179b9e322ffcbe631062f398d00636b92",
+      "aFieldRevealStart": "31b579986f2e03dd4bc9c702c1b0ff15afc557f1744ab80e97f43d517d17bd9a"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "cf58e2a7156fd438c4def2eacc1423094ca2f8ec9d37536e56438e50cbd09520",
+      "normal": "bdc9c42463e3e5866ed372aba92d1338658452b6cb16ebeb4558c729911a0ada",
+      "aFieldRevealStart": "ad008a70807bfd77fe241830c28cc8aca496ed247fccb09d4c4de73cd2232e85"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "8b5929f223c7cf369802ea829f57e8f3694ae328cefc95dfeef41d09a8a7042a",
+      "normal": "9e8655263cc7d0866249d37f0292c7a85b95768b1f6600d7750e840c1f41cf1e",
+      "aFieldRevealStart": "d7939c5116c6318a089b194a07abdfa7c35bf00ece9438294952b29ba047084c"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "93c82a0df1ef63dc5ce77dbe4e35bbe5cc6e734b314fcfd85ef4cea4c7e13846",
+      "normal": "b3043c9a43d4ad80ce22f17ce5251890bc87bbf7a932309abbafa0919dc7346c",
+      "aFieldRevealStart": "cbf1010b7b6a45bd0b6c5b23b87c1fe9148363e9da78fbcc890ff3daca7e92cf"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "be88d94180264a0ee322a402277c472db79565721eee5caabc68d3dc4b3564ab",
+      "normal": "70dbe38ab18db2a0d7d162b9dabf4f03659e1dfd3466a40a8d9a43c2b8f5b996",
+      "aFieldRevealStart": "c376fbb43d6f21faeba5f59aa04410bb6481a403189f3c1ccdb36494dec653be"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "6a3e87e67af0e5194133109dc6084728d9a4f56eb5e5aee7a0cc89d9c9c727e5",
+      "normal": "90b255724d4cd1db42846e6a0e9f9a580ab8d4e6c53f50530d2941d01308e072",
+      "aFieldRevealStart": "bb46ec85dc9ca9e08977f24d9c9ac1e55a5b5c47e7b089ac1413e779e44e7181"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "ac02478f85876de1b27dd25b9098fdeb5576c0264b331c06eb8d6c67dd888d07",
+      "normal": "9cd36ce385bcfe6f5032116a78054a237eb566df235095dc951d24c3741dcc20",
+      "aFieldRevealStart": "c3324e04f69b8ab14b170239fc39630cffa48da6ecc3937c4d4f9bb62f2f8168"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "96d1008af3367318e79a5af85cee0b809f8b0d5b2bf91736205bee8ecd2a69d3",
+      "normal": "5c6045efcb0df80e04aa974e2e82c607136fcd031fc75ccd22f93dd4ffcc2d7f",
+      "aFieldRevealStart": "23492bab10d44d6e2fa780ca3d6b1685e61f452bbc6665cf2028f9fe1a6bddc5"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "090be42e3fcf0cbe1a359708ee81df874bf54a5c490efc6e6128b556e8620f93",
+      "normal": "138a07d8f4a24b8f678a56ef6daa2efe5f7f8adb268b53453fc0988061d68d73",
+      "aFieldRevealStart": "23cbd4058d9de7e76d50dd44ef4c2c1cc9ce0dd8756c969698f348fd886dfd81"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "675c5b571696a6971f839e88bf74cbbf4b2b5c0d739f6cad4b2a985b9c24b649",
+      "normal": "deaa4b94278d3a6c9cbdd02971168dc676f519e577fa453c29d97de1c0bed204",
+      "aFieldRevealStart": "d271872e110bd2e349a4097f72bb52e8cc9aa307d31dbb8b30a236d636b5acca"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "93369731bee3bce8d83132a814835333d040692498694ba71c6d92b43edaf128",
+      "normal": "4c5e210d4c2e5173baa43380db88abc7891242f63b4b280e33f737391e9cb45b",
+      "aFieldRevealStart": "46d465422d8a5c0f3595c24ab981a0e10ee914db7f3a75eb88700b2b258cf1fd"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "8e5638f2f909ea49f0fae80bd5d131e66df1057a44d1339044badbbb2cd89927",
+      "normal": "ecfebdf071d105794fe9245d2dc26aa418ad6b06d2c6bb3c81a0606ed7fc253d",
+      "aFieldRevealStart": "e3da4fad4c1399d36132630bd4789b697556811e98464b6e1bf1c2796f195653"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "1fd982e1dd1322640242779c09bec71f7fcb281617935dccc81f8da74cf310d3",
+      "normal": "19a6da291b52daa6e03af0a44cd065541f8dcd6a5c90a8b219d6b1ffe7722d53",
+      "aFieldRevealStart": "13aabfef76c9d1ecab59dca36144d9724bfdc3add42ff914eb3aee7a3a727bf5"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "88f6216de4fe210fae7e9136be447c2940ca5c9bceb5196c91607b8b0988bddf",
+      "normal": "eaed244394cf1071d4c3860cdccdb11d36859dd1baea6ab1802abd30c2bdba2f",
+      "aFieldRevealStart": "4d207191557782675211f14440b10a2b85fd87a9b69d45908f96a9f60cd6d7e8"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "0a41b87945fda3c310d8469ec6297ed1e31e5ebb19701a740caa9751f977f67e",
+      "normal": "6184d4e2d354b379a3ed272694a501a9e6366181d22bed155c186cbf4baf5170",
+      "aFieldRevealStart": "46cb6b46f551000f6062822bf4deef95da13e50f8ffc9a56ddf979f4879e95de"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "00fe6169a80b045c72cd6333f8818a8ae6fac4ec62c54e642a72915e2b7f7c6b",
+      "normal": "5c49deb7b6e7d46b557c64ec635a92f89bf396781b5a4ad11cfb7b43a2a6bb21",
+      "aFieldRevealStart": "b2e2852282f5e9ebeac4997dee8396cc3365267c3af66d6cb03c50dc82b8704d"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "f39f8b51a17322e6cbd77cf80a30bc7564283cc6f7db1d7be0974122f78b16ac",
+      "normal": "ecb8b07ba01e6678392cd3e65dfe683f7788d02a197edd5d59a6821a05a000f1",
+      "aFieldRevealStart": "83c0b0c49b028a6e5530ac33506c0394aa44b788a31dbe3f11b06436d00b4517"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "721716be6b060e1607d1f2e6f10347b90aab81cb1f54432b7c6991328e3627f6",
+      "normal": "f890be8539bd8e76484b14e498a7641f28b501b666f2e508c11831f018a1b7bf",
+      "aFieldRevealStart": "c8f1d136779111e2f6e7158fcad73febd801ef281c81befe5a9d7fdb9a24aa79"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "30d6c617b5686c1d9904add5b1327f756ed930bde82e2824f556a972970a2e07",
+      "normal": "1ff050c282ab9b9f806f6b07ad28418a3716fee07ac1ac69c33bd3b6db78a0e4",
+      "aFieldRevealStart": "beaa95e1e9c388dfa06e4681195a62209e62c1776de5d60d9603eac88522bbff"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "555a1206c789d1dcb45ac6646f2df227907b2987979a41e9dd74e008e18191f1",
+      "normal": "a19b35434c76679f2ccd7c907422f84f4ba93ecea8ee2c3eb277c0fc8f51581e",
+      "aFieldRevealStart": "ab206cd0b2f38c83e9b91b02bec6b7c86d5bb20442c7e606b5216d388cd93f3a"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "b11452d9167bc4dadb31bea88a4621678b38bff0a86b0af212dace06edf6a7ba",
+      "normal": "6df53d6494843e2003fd049ac65265925bac9b0cfd91ad805e495d701584c51f",
+      "aFieldRevealStart": "445975cc947f253723f10eec2344ab2f94bdbbe8e208b5731938e05dd03b6817"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "7516f3554e026f282713f9525e7a23089c92f420c0db2ac4e939e475dea1590f",
+      "normal": "4a3c1cdfdbefce339a2cc62f0aebeb2e5ed4f07414a7b89967bda8c693c5a1b6",
+      "aFieldRevealStart": "4e4fbfd64e5c56890e3a49446d1209f586c0f221c9a7b896a07ece4f3f32e643"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "55be81b04161a3ff3a0b92e184512cb1c811987dc8e8c88d6549b3ae3f5296fa",
+      "normal": "d8384f78a0eea52569ad09bd28ed66c08d43a4f5478a3cf88feb1ff80dada3f2",
+      "aFieldRevealStart": "4d8d4a3d96ce1a5a646f8084fc60b29381947cf760522ffa7815e0eb23483582"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "075d50b893914fd7a0a4d8ec4547bb250271470dc0c8473519e0484418d31566",
+      "normal": "27fddfe30f8438cc061ae0fbeb9d3d47bcf21c6125b00f075f8b1c1474eeca1d",
+      "aFieldRevealStart": "10fa8d97b77390170bd409664eae5b402290594e9adbf70438a98b927489bb39"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "c84410f21145b13fa211a77876c978ccfddfd0cf1ea0f322f94d3555fcba63f4",
+      "normal": "acd83387258e4683b1d52a21eaf3dfebf26f853cde3d9af00925f9e386474b8c",
+      "aFieldRevealStart": "2b3f5b87097b4daf8b7c59c04329ac6c694f5d8f47d77d09c80d9b78ccedffb5"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "c0854571b2e3d915b990a0374c95fe28efde47b59815e0ce753e81c6eada954c",
+      "normal": "3c3d29aa14d620c3f6ee03c7d9e2b73f4b88a0708c74593b4f9be095a8ba85e3",
+      "aFieldRevealStart": "1cdf031a0f2aad5f8844961d839c15d785587f17e348d7a3b81d389e3f3d8246"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "029d7547c8c23d677c9ac289688e703262ef406be2a31f46088e447d245cd224",
+      "normal": "3437a3addfdd51ce8489011ed66eaf6a15a379245edfc81273e3945f16070580",
+      "aFieldRevealStart": "0ecad5eec8687b2712f662faab978d388999c8ed8b4be58adfcc8019811e5f50"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "0d9f1bf37b13423bf354daf8fd9badf3b0203bf14c94f6b8f7873a3136e396e6",
+      "normal": "a3ff82ca1d1e3f70613667ae74c767e107f2a2b657854c4ab4e0aee118ecd0df",
+      "aFieldRevealStart": "c48f0edfca75abb032f384332040d0963392ef70cbdee5fd7d406d31965476cf"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "2d5bb9da42ce4510e0cf7fca0321286020dbfc624a632e4f8af527667c79c13a",
+      "normal": "dfe89f7cee04fa83acab63cc678a52ee1bea86e4ef80e6e5a0930fefaf99140f",
+      "aFieldRevealStart": "82aeaa84bfe8977c75683a866147999213bbbf602fc88046845667dde3954a6e"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "8c8bab928a1e2e92c197c1ee450eaf0a76bfcae7b5ed97171a7383b30ca00314",
+      "normal": "628c605907e759e06addaaf76ce5ac30a1a1f2456b10574d1f23799fe9d3c034",
+      "aFieldRevealStart": "07deba32c0cf8a305ec58791c34b85b1399850b87e3bf99890ac0bfbdb9501b0"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "32f6082334a9649cbaf3307efdd918da38bea9685d4b187a9a486ebd456f9bfd",
+      "normal": "375bd83634c97b104cc7e75a48b23baa2820c96e3272873bf47c4c40ebd42106",
+      "aFieldRevealStart": "435dab5b6ec36db21e71eff8d2b2a8d67bdb5fcf6d1aa2b459d874ff40d6487c"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "572fc5603fd3f9f348886fa87b427c4ef68479bda23c85f4795c160641b3a508",
+      "normal": "b96fededc8058ff24ba2b9c17e3d322af2d4d72bda9148893be752f778777d9e",
+      "aFieldRevealStart": "57cdf53581d490ba5a1bfe7268574b5b86e0093d09c712f05bddab0e5aaf281a"
+    }
+  },
+  {
+    "role": "mineral",
+    "geometry": {
+      "position": "abd2d754d286ecf02dcb0892a49396565fb7a3d880cef3bcf19e1a962e6549ae",
+      "normal": "153bb8892ed3942f5545dc3044945bfff99a9761af5e5c9d0a642307eb7c2afc",
+      "aFieldRevealStart": "8ecdccf2857ca7bbc3aa1b285bc1fcb0f33de27844a85e9bc392b48bcd4eac4e"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "87ac6719f7af2425749d604c58d91b1fc4853f36ed165f880ed01b896c339405",
+      "normal": "8ab0275582e10ec357f0de625957e98bcec207f461eb429c88988921c56dce15",
+      "aFieldRevealStart": "d117dd7afefd1a81a1953a3c47879f002c0e6c04e375b96f203dd4fc139f31d0"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "849df8c691df71ef720e571576c5eb1ad489dd2cacdb999c3784942bb39a6d99",
+      "normal": "599dd97ea21dd6ff6dfd4763e5b9ab6543e1c25cabe6a148185c5841c7253f03",
+      "aFieldRevealStart": "057668b6377342612e31cd03666e3a5347380bc5c127ef29c07bcbc867b17aad"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "6ad8ad30190315465bd6e37e050765b9cb9d236e9a9bd8e28866a415e7175729",
+      "normal": "a6a41177239ecf9f6c812e0436ff222edf769ce845e177d8eb74800eef2b28b3",
+      "aFieldRevealStart": "f3ceacfef86fc08f9574dbffa306b2a3a22b04dd4cbda412bc86e467f3088125"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "e799ab84cd6bc663d8abbb68b47efbe115ed8af8cae1bab70883814a9004c975",
+      "normal": "b3bb46ffdf13f1c728a33679ed3c9f07d65aafcf3930fa0d27fc74b6832c9212",
+      "aFieldRevealStart": "4d1c5d11c6ec26b00a6304704ea3b52cf358cd6bab93ce30e9363c7e5e6a535c"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "5381135d250c7ebcc1f5f67f310f9e4c721f234c34e713f0e6ed6cffb75783ad",
+      "normal": "1035dd6667d9ebcfbee87a6c0a481b4f59812f2119e4f7ba0b30601999d1d26c",
+      "aFieldRevealStart": "05268d0ec075782dcd3f7820566fc6560e7eaf24a6b3b46993795214ff7c716f"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "a6f5f6d5fad845ab4ea7eac5353427de2d038aa6d5e7a80d40a237642f4b86de",
+      "normal": "2477677f13d9eb8e2f51ac885fb34e445b3d5c88d3ebb9d1370f818f55e5662e",
+      "aFieldRevealStart": "a8ec47bb653160377d38bea8385ded4851822af8cb379721d8fd8712b26e660f"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "97c14c8b2d33c275dcc94c9377d4c68bd55a7fae49bbb7ad88c96087e88d723c",
+      "normal": "7fa4e03bfec4e75d25fbeded445db0568cd45751107affd411673a28017f5346",
+      "aFieldRevealStart": "b9f4f076805bab323b0a80e9bbfea61c7fc9e7ddcfdd1bc5012565f6e0fe6ed2"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "ac755de55bd3d9a32f876bddc08a9105c09ff54e4b549359134adeec31946b52",
+      "normal": "4f4c9c4f5eccde97121a1daada615a375ee539f16775ad81031b2a806e3f7531",
+      "aFieldRevealStart": "6822a133aab87bbdbe12e39e6e32867b94b4d9e295fb42a1cfaeef1b15906b05"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "9588d8c6e2ec088c96cbb0ec9c23760d9ce54d617d8cd0be26e6f2a538051487",
+      "normal": "61cd88bdafb7456f46d925137d0503f6d81aeb4d7965fc69613bf1368da05985",
+      "aFieldRevealStart": "af7f84e6b8645d247bfadeb930253b627f6f36c19da635b1ba37ac1028051044"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "b714316d9401c302617fe0e87baa9bd2446d2f630345ce6cf4b2b560d3236e17",
+      "normal": "bf660928f6711ea3b96c6f51c5a68a9cd65a4d582c66a9f75589b05a348752a9",
+      "aFieldRevealStart": "ed221fb4a5e921d898a4aa83601bdc0318f6c4b99152dab7c7870044196290fc"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "d73a3ae4c29fd451d43db5f6f07a6299baf67661c06488f6d15ba67d9adf0aa5",
+      "normal": "87082dadfde3c593a37cd133260da062ef6c48138ee88eccff8817f2d07573ad",
+      "aFieldRevealStart": "a218c13f77e75dac6454779320739ae4511d76e9db9bd058a2ec01e6c77a9ec1"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "79bac3f60c088d6d136b04ef9874b021a597167206a1915ec54054ad122bc11d",
+      "normal": "cdd74d35af5caedfea459515a9f95b8102d82a4b2db3d710983df6f5939ddcb9",
+      "aFieldRevealStart": "2ba9fefa2a79d6fdc4b9b0a22076e805901c292f4583baf36c5585ffc3fc714a"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "176a507ca6df58193db17266ec70b177a23975561dcabf82684bb74da17f0a9d",
+      "normal": "6320a170d24376743cf836b6212a2d7fd81fbdfc34da02f875d938aa486e79df",
+      "aFieldRevealStart": "8c1bdb1883e70418581923165d9c21870fc3684446f3737ee335ac348143c724"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "d543206da7c3dba767a027a34aa9be87bd1be5625bc6f0f5f205619144fd996b",
+      "normal": "c51a286cc2f5b5537fb00be568111c67f2b31fab404a5f2a72a20f814333d538",
+      "aFieldRevealStart": "55800d4c60238d3d70523dbddba68646f2247c401c2ef5763470727322a412c3"
+    }
+  },
+  {
+    "role": "organic",
+    "geometry": {
+      "position": "32f10f315846ccff5b09aa581c806129bef71a338efcd7b1f98d9ad9469fcf26",
+      "normal": "dea857c0ab83bdb4c35dc1169097f57a8a8a9810522ffdb3926c0c13ff8a599c",
+      "aFieldRevealStart": "b31da75105c26e4ed7ee2bdd7706d012bee92b82ee3bff92c9a263c7749795ef"
+    }
+  }
+]
